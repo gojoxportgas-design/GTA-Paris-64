@@ -8,8 +8,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/dragonminded/libdragon:trunk
-      options: --platform linux/amd64
+      image: ghcr.io/dragonminded/libdragon@sha256:9fe2843c9b7289393c1885be62391140e8b4cdb3edbc715f202dea16f554c5d2
+      
 
     steps:
       - name: Get project
