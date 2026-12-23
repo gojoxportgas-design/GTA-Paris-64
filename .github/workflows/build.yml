@@ -9,7 +9,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/dragonminded/libdragon:preview
+      image: ghcr.io/dragonminded/libdragon:latest
 
     steps:
       - name: Get project
