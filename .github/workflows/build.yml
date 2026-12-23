@@ -8,7 +8,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     container:
-      image: ghcr.io/dragonminded/libdragon:latest
+      image: ghcr.io/dragonminded/libdragon:trunk
       options: --platform linux/amd64
 
     steps:
